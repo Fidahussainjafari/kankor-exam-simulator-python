@@ -16,11 +16,11 @@ Many students in Afghanistan lack access to expensive preparatory courses or rel
 1. Make sure you have **Python 3.x** installed on your computer.
 2. Clone or download this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Fidahussainjafari/kankor-exam-simulator-python/edit/main/README.md
    ```
 3. Run the simulator in your terminal:
    ```bash
-   python main.py
+   kankor_exam.py
    ```
 
 ## 🖥️ Sample Output
